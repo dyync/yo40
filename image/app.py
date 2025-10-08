@@ -32,9 +32,9 @@ def load_model(model_id, device, dtype):
         #         torch_dtype=dtype,
         #         use_safetensors=True
         #     ).to(device)
-            current_model = DiffusionPipeline.from_pretrained(
-                "stabilityai/stable-diffusion-2"
-            ).to(device)
+        current_model = DiffusionPipeline.from_pretrained(
+            "stabilityai/stable-diffusion-2"
+        ).to(device)
         print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [START] [load_model] [success] Model loaded!')
     except Exception as e:
         print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [START] [load_model] [error] Failed to load model: {e}')
