@@ -1,4 +1,3 @@
-for this code:
 import uvicorn
 import redis.asyncio as redis
 import time
